@@ -1,7 +1,7 @@
 {
-  "versionCode": 0,
-  "versionName": "Ainda não publicado",
-  "changelog": "A primeira versão assinada do atualizador ainda não foi publicada.",
-  "apkUrl": "",
-  "sha256": ""
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "changelog": "Atualização automática do PlayMouse: melhorias e correções.",
+  "apkUrl": "https://raw.githubusercontent.com/mprintes1337/PlayMouse-Updates/main/PlayMouse-latest.apk",
+  "sha256": "d322b186f210a019a746c9d6aaddd45e572c704879c3a2adcdc3e833f3597052"
 }
