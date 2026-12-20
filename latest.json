@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8.1",
-  "changelog": "PlayMouse 0.8.1: diagnóstico de botões e eixos do DualSense para corrigir o mapeamento com dados reais.",
+  "versionCode": 10,
+  "versionName": "0.8.2",
+  "changelog": "PlayMouse 0.8.2: versão MOBILE automática e botão PS no controle virtual; mantém diagnóstico para ajuste preciso dos comandos do DualSense.",
   "apkUrl": "https://raw.githubusercontent.com/mprintes1337/PlayMouse-Updates/main/PlayMouse-latest.apk",
-  "sha256": "1e2e96978b86682b1535f8856befd972556e96a060014807a8106ec9aeca54ce"
+  "sha256": "5295d287d5164d38fbab6d6f00283b44929e607605d365356007754c6a1531ec"
 }
