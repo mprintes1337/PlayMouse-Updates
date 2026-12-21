@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.8.6",
-  "changelog": "PlayMouse 0.8.6: foto original do DualSense com destaques interativos e movimento dos analógicos.",
+  "versionCode": 15,
+  "versionName": "0.8.7",
+  "changelog": "PlayMouse 0.8.7: controle DualSense vetorial com destaques interativos e analógicos.",
   "apkUrl": "https://raw.githubusercontent.com/mprintes1337/PlayMouse-Updates/main/PlayMouse-latest.apk",
-  "sha256": "826c7778f91cec9e37713231335f3ad5ce2e19d6591ef4ad46c3c409deea0f0d"
+  "sha256": "f652890252e2a6c27acb009036a5a9072ae4a306dca47c0bef2fd569f8ad2865"
 }
