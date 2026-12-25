@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.8.8",
-  "changelog": "PlayMouse 0.8.8: correções de estados de botões físicos e virtuais, mapeamento e indicadores dos gatilhos.",
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "changelog": "Atualização automática do PlayMouse: melhorias e correções.",
   "apkUrl": "https://raw.githubusercontent.com/mprintes1337/PlayMouse-Updates/main/PlayMouse-latest.apk",
-  "sha256": "12a77217c7080fc2722cab784eb886e566dc0756a36b4ffa7f487bab7ac25373"
+  "sha256": "2aa2adcbf0e4a8e6190bed4934d4b58e7764cbe2a90ed4e3e8fa4b581d5c00ce"
 }
